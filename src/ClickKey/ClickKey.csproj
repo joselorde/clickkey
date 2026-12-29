@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <!-- Só para o ícone junto ao relógio (NotifyIcon); a interface é WPF. -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ClickKey</AssemblyName>
+    <RootNamespace>ClickKey</RootNamespace>
+    <Version>2.0.0</Version>
+    <Product>ClickKey</Product>
+    <Description>Zwift Click V1 e Zwift Play para teclado — aplicação independente</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\ClickKey.ico</ApplicationIcon>
+    <DebugType>embedded</DebugType>
+    <StartupObject>ClickKey.Program</StartupObject>
+    <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Evita ambiguidades entre WinForms e WPF: os tipos WinForms são sempre qualificados. -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="WPF-UI" Version="4.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\ClickKey.ico" />
+    <Resource Include="Assets\ClickKey.png" />
+    <None Update="Assets\ClickKey.ico" CopyToOutputDirectory="PreserveNewest" TargetPath="ClickKey_Orange_v02.ico" />
+  </ItemGroup>
+</Project>

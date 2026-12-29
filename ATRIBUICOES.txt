@@ -1,0 +1,66 @@
+﻿CLICKKEY 2.0.0
+
+Nova implementação C# e interface Windows (WPF) preparadas em 29/11/2026.
+Símbolo vetorial Z branco sobre fundo laranja e comandos desenhados com formas
+vetoriais próprias (XAML/C#), criados para esta aplicação. Não foram
+incorporados logótipos, nomes de produto como ícone ou imagens da Zwift, do
+MyWhoosh ou do BikeControl.
+Licença da aplicação: GNU GPL versão 3 (GPL-3.0-only), sem garantia.
+
+PROTOCOLOS (BikeControl, versão GPL-3.0)
+Os leitores dos protocolos do Click V1 e dos Zwift Play foram adaptados das
+informações e do fluxo de ligação do BikeControl (anteriormente SwiftControl),
+de Jonas Bark e colaboradores, na tag gpl3, a última versão publicada sob
+GPL-3.0:
+https://github.com/OpenBikeControl/bikecontrol/tree/gpl3
+Commit: 54b9751a070a19fe4307558b67bd1df57f802072
+
+Ficheiros de referência GPL preservados no pacote de código, em upstream-gpl
+(todos da tag gpl3, com a licença original LICENSE):
+- lib/bluetooth/devices/zwift/constants.dart
+- lib/bluetooth/devices/zwift/zwift_device.dart
+- lib/bluetooth/devices/zwift/zwift_click.dart
+- lib/bluetooth/devices/zwift/zwift_play.dart     (PlayKeyPadStatus, 0x07)
+- lib/bluetooth/devices/zwift/zwift_ride.dart     (RideKeyPadStatus, 0x23)
+- lib/utils/keymap/apps/my_whoosh.dart           (teclas do MyWhoosh)
+- lib/bluetooth/devices/base_device.dart          (pressão longa)
+
+NOTA SOBRE O COMMIT 577ed69
+O caderno de encargos indicava o commit 577ed6918ca7b20b5da4490ff3585dad74973a42
+como GPL-3.0. Verificado em 29/11/2026: nesse commit o BikeControl (incluindo
+prop_public) está sob uma licença «Non-Commercial» própria; só as versões até
+à tag gpl3 continuam sob GPL-3.0. Por isso, para manter a ClickKey 100 %
+GPL-3.0-only:
+- não foi copiado nenhum ficheiro desse commit para o projeto ou para o pacote
+  de código (nem zwift_play_fw2.dart, nem prop_public/lib/protocol/zwift.pb.dart);
+- esses ficheiros foram apenas consultados para confirmar factos de
+  interoperabilidade, sem copiar código: byte 0x0E do Play com firmware 2.x,
+  serviço FC82 tentado primeiro, campo 3 (AnalogPaddles) de RideKeyPadStatus,
+  Location 0/1 e regra de direção «para dentro / para fora» das patilhas;
+- o protocolo do firmware 2.x é o do Zwift Ride, já presente em zwift_ride.dart
+  da tag gpl3 (máscaras RideButtonMask e limiar 25).
+A definição factual das mensagens é:
+- 0x07 PlayKeyPadStatus: 1 RightPad, 2 Y/↑, 3 Z/←, 4 A/→, 5 B/↓, 6 Shift,
+  7 On (enum ON = 0, OFF = 1, omitido = ON), 8 Analog_LR e 9 Analog_UD (sint32).
+- 0x23 RideKeyPadStatus: 1 ButtonMap (uint32, bit a 0 = premido),
+  3 AnalogPaddles repetido (1 Location, 2 AnalogValue em sint32).
+
+INTERFACE
+- WPF-UI 4.3.0 (Wpf.Ui e Wpf.Ui.Abstractions), de Leszek Pomianowski e
+  colaboradores, licença MIT: https://github.com/lepoco/wpfui
+  Licença e avisos em licencas-terceiros\WPF-UI-LICENSE.txt e
+  licencas-terceiros\WPF-UI-ThirdPartyNotices.txt.
+
+COMPONENTES MICROSOFT REDISTRIBUÍDOS
+- .NET 10 e Windows Desktop Runtime (WPF e Windows Forms), versão de
+  publicação indicada em ClickKey.runtimeconfig.json. Licenças e avisos em
+  licencas-terceiros.
+- Projeções Windows SDK / WinRT.Runtime, fornecidas pelo pacote
+  Microsoft.Windows.SDK.NET.Ref. Avisos incluídos em licencas-terceiros.
+
+O instalador foi criado com Inno Setup, de Jordan Russell, Martijn Laan e
+colaboradores. O compilador não faz parte da instalação do ClickKey.
+
+Zwift, Zwift Play, Zwift Click, MyWhoosh e BikeControl são designações dos
+respetivos titulares. Não existe afiliação, patrocínio ou aprovação por esses
+projetos.

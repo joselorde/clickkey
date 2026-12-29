@@ -1,0 +1,646 @@
+{
+  "suite": "ClickKey 2.0 automated checks",
+  "tests": 127,
+  "failures": 0,
+  "v02Tests": 41,
+  "results": [
+    {
+      "group": "v02",
+      "test": "plus down",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "minus down",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "both released",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "both pressed",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "protobuf omitted plus defaults to ON",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "protobuf omitted minus defaults to ON",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "protobuf empty message defaults",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "field order independent",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "duplicate enum follows last value",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "unknown varint field skipped",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "unknown bytes field skipped",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "unknown fixed32 skipped",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "unknown fixed64 skipped",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 0",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 1",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 2",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 3",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 4",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 5",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 6",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 7",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 8",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 9",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 10",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "invalid packet 11",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "parser handles random packets without exception",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "repeated Bluetooth notifications produce one press",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "release and repress produces new press",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "independent simultaneous buttons",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "reconnection resets button state",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "rejects V2 manufacturer even if named Click",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "recognises V1 manufacturer without name",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "recognises BC1 name fallback",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "rejects unrelated device",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "foreground Zwift process recognised",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "Win32 INPUT size correct",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "A is sent using physical scan code",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "key-up flag present",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "arrow uses extended scan code",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "key selections unique",
+      "passed": true
+    },
+    {
+      "group": "v02",
+      "test": "settings serialisation preserves selected keys",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "comando direito com A premido (campos 1=0, 4=0) \u2192 R_A",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "comando esquerdo (1=1) com \u2191 (2=0) \u2192 L_Up",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "comando direito sem nada premido",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "campo omitido = premido (campo 7 omitido \u2192 L_On)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "campo omitido = premido (campo 6 omitido \u2192 R_Side)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "RightPad omitido vale ON = comando direito",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "mensagem vazia: todos os bot\u00F5es do direito premidos",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "mapa completo do esquerdo (\u2190, \u2192, \u2193, SB)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "mapa completo do direito (Y, Z, B, ligar)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "zigzag: C8 01 = \u002B100 e C7 01 = \u2212100",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha direita \u002B100 \u2192 para fora (R_PaddleOut)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha direita \u2212100 \u2192 para dentro (R_PaddleIn)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha esquerda \u002B100 \u2192 para dentro (L_PaddleIn)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha esquerda \u2212100 \u2192 para fora (L_PaddleOut)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha abaixo do limiar (50 \u003C 60) ignorada",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "patilha com histerese: 100 \u2192 50 mant\u00E9m, 40 solta",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "campo 9 (Analog_UD) \u00E9 ignorado",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: truncado: tag sem valor",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: truncado: patilha sem valor",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: truncado: varint a meio",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: enum inv\u00E1lido (2)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: tipo de fio errado",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: tag zero",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: varint inv\u00E1lido (11 bytes)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: campo desconhecido 10",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: campo desconhecido com bytes",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: campo desconhecido fixed32",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: tipo de mensagem errado",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "rejeitado sem exce\u00E7\u00E3o: pacote vazio",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "pacotes aleat\u00F3rios 0x07 sem exce\u00E7\u00E3o",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "resposta \u00E0 sauda\u00E7\u00E3o RideOn 01 04 n\u00E3o \u00E9 evento de bot\u00F5es",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "keep-alive 0x15 e bateria 0x19 (mensagem[1] = %)",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "an\u00FAncio: 0x03 esquerdo, 0x02 direito, 0x0E firmware 2.x, Ride e Click V2 fora",
+      "passed": true
+    },
+    {
+      "group": "play-1.x",
+      "test": "filtro de duplicados por transi\u00E7\u00F5es (ButtonTracker)",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "ButtonMap com todos os bits a 1 = nada premido",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "bit 0x10 a 0 \u2192 R_A",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "patilha Location=1, valor \u221230 \u2192 patilha direita (limiar 25)",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "patilha Location=1, valor \u221220 abaixo do limiar",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "patilha Location=0, valor \u002B30 \u2192 patilha esquerda para dentro",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "patilha esquerda com Location omitido (proto3) e valor \u221230 \u2192 para fora",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "bot\u00E3o lateral = shift up L/R",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "setas, Y/Z/B e ligar L/R",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "bits s\u00F3 do Ride (shift down, power-up) s\u00E3o ignorados",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "grupo anal\u00F3gico do campo 2 tamb\u00E9m \u00E9 aceite",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "sem ButtonMap a mensagem \u00E9 rejeitada (seria \u00ABtudo premido\u00BB)",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #0",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #1",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #2",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #3",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #4",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "2.x malformado rejeitado sem exce\u00E7\u00E3o #5",
+      "passed": true
+    },
+    {
+      "group": "play-2.x",
+      "test": "pacotes aleat\u00F3rios 0x23 sem exce\u00E7\u00E3o",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "toque: tecla em baixo, 65 ms, em cima (um impulso por press\u00E3o)",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "manter premido: em baixo ao premir, em cima ao soltar",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "manter premido com Ctrl: modificador primeiro, solta pela ordem inversa",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "contagem de refer\u00EAncias: dois bot\u00F5es na mesma tecla, sobe s\u00F3 quando ambos soltam",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "limite de seguran\u00E7a de 30 s solta e regista",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "destino recusado: tecla n\u00E3o fica contada nem \u00E9 solta depois",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "toque ignorado se a mesma tecla estiver mantida por outro bot\u00E3o",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "soltar tudo quando o dispositivo se desliga",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "soltar tudo quando o perfil muda",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "soltar tudo quando a janela ativa deixa de ser o destino",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "soltar tudo quando o utilizador pausa",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "soltar tudo quando a app fecha",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "depois de pausar e retomar, s\u00F3 uma nova press\u00E3o envia",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "duplo toque: 2 press\u00F5es em menos de 300 ms \u2192 a\u00E7\u00E3o dupla",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "duplo toque configurado: toque simples s\u00F3 depois de 300 ms",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "duplo toque: press\u00F5es separadas por mais de 300 ms s\u00E3o dois toques",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "duplo toque s\u00F3 atrasa o bot\u00E3o configurado",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "press\u00E3o longa: mais de 550 ms \u2192 a\u00E7\u00E3o longa, sem toque ao soltar",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "press\u00E3o longa configurada: soltar antes de 550 ms \u2192 toque normal",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "press\u00E3o longa \u002B duplo toque no mesmo bot\u00E3o",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "altera\u00E7\u00E3o no editor aplica-se de imediato \u00E0 press\u00E3o seguinte",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "perfil Zwift predefinido = v02 (Toque, PlusKey/MinusKey, destino ZwiftApp/Zwift, Play sem a\u00E7\u00E3o)",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "perfil MyWhoosh predefinido (sec\u00E7\u00E3o 6.4)",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "teclas novas: Page Up/Down, Home/End, num\u00E9rico, - \u002B , .",
+      "passed": true
+    },
+    {
+      "group": "motor",
+      "test": "exportar e importar perfil em JSON",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "Zwift aberto \u2192 os Play nunca s\u00E3o ligados (mesmo com MyWhoosh aberto)",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "Zwift abre com os Play ligados \u2192 solta teclas e desliga primeiro",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "MyWhoosh abre (Zwift fechado) \u2192 liga os Play",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "MyWhoosh fecha \u2192 solta teclas e desliga os Play",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "op\u00E7\u00E3o \u00ABLigar os Play quando o MyWhoosh abrir\u00BB desativada \u2192 n\u00E3o liga",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "\u00ABLibertar Play\u00BB mant\u00E9m-nos livres at\u00E9 o MyWhoosh voltar a abrir",
+      "passed": true
+    },
+    {
+      "group": "ligacao",
+      "test": "\u00ABLigar Play agora\u00BB funciona com o Zwift fechado e o MyWhoosh fechado",
+      "passed": true
+    },
+    {
+      "group": "migracao",
+      "test": "migra\u00E7\u00E3o de settings.json da v02 preserva tudo e faz c\u00F3pia .bak",
+      "passed": true
+    },
+    {
+      "group": "migracao",
+      "test": "PlusKey/MinusKey continuam a acompanhar o perfil Zwift (compat\u00EDvel com a v02)",
+      "passed": true
+    }
+  ],
+  "hardwareTested": false,
+  "zwiftTested": false,
+  "myWhooshTested": false
+}

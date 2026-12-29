@@ -1,0 +1,47 @@
+<Page x:Class="ClickKey.DiagnosticsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      Title="Diagnóstico" AutomationProperties.Name="Diagnóstico" ScrollViewer.CanContentScroll="False">
+    <Grid Margin="28,16,28,24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <TextBlock Text="Diagnóstico" Style="{StaticResource PageTitle}" />
+        <TextBlock Grid.Row="1" Style="{StaticResource PageSubtitle}"
+                   Text="Registo ao vivo das ligações, pacotes recebidos (em hexadecimal), botões e teclas enviadas pelo ClickKey. O registo nunca guarda o que escreves no teclado." />
+        <DockPanel Grid.Row="2" Margin="0,0,0,12">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                <ui:Button Content="Copiar" Margin="10,0,0,0" Click="OnCopy">
+                    <ui:Button.Icon><ui:SymbolIcon Symbol="Copy24" /></ui:Button.Icon>
+                </ui:Button>
+                <ui:Button Content="Limpar vista" Margin="10,0,0,0" Click="OnClear" />
+                <ui:Button Content="Abrir pasta" Margin="10,0,0,0" Click="OnFolder" Appearance="Primary">
+                    <ui:Button.Icon><ui:SymbolIcon Symbol="FolderOpen24" /></ui:Button.Icon>
+                </ui:Button>
+            </StackPanel>
+            <WrapPanel VerticalAlignment="Center">
+                <CheckBox x:Name="ShowConnections" Content="Ligações" IsChecked="True" Margin="0,0,14,0" Click="OnFilter" />
+                <CheckBox x:Name="ShowPackets" Content="Pacotes" IsChecked="True" Margin="0,0,14,0" Click="OnFilter" />
+                <CheckBox x:Name="ShowButtons" Content="Botões" IsChecked="True" Margin="0,0,14,0" Click="OnFilter" />
+                <CheckBox x:Name="ShowKeys" Content="Teclas" IsChecked="True" Margin="0,0,14,0" Click="OnFilter" />
+                <CheckBox x:Name="ShowGeneral" Content="Geral" IsChecked="True" Margin="0,0,14,0" Click="OnFilter" />
+                <ui:TextBox x:Name="Search" PlaceholderText="Filtrar (ex.: 23 08)" Width="200" TextChanged="OnSearch" AutomationProperties.Name="Filtrar o registo" />
+            </WrapPanel>
+        </DockPanel>
+        <Border Grid.Row="3" Style="{StaticResource Panel}" Padding="4">
+            <ListBox x:Name="Entries" BorderThickness="0" Background="Transparent" VirtualizingPanel.IsVirtualizing="True"
+                     VirtualizingPanel.VirtualizationMode="Recycling" ScrollViewer.HorizontalScrollBarVisibility="Auto"
+                     AutomationProperties.Name="Registo de diagnóstico">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" Style="{StaticResource Mono}" Foreground="{DynamicResource TextFillColorPrimaryBrush}" />
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Border>
+    </Grid>
+</Page>

@@ -1,0 +1,125 @@
+﻿CLICKKEY 2.0 — GUIA RÁPIDO
+
+Aplicação independente para usar os comandos Zwift como teclado no Windows:
+- Zwift Click V1 → duas teclas no Zwift (exatamente como na versão 1.1).
+- Zwift Play esquerdo e direito → teclas no MyWhoosh, incluindo «manter premido»
+  para virar.
+Sem subscrição, conta, telemetria, compras ou ligação à Internet durante a
+utilização. Windows 11 x64 e adaptador Bluetooth Low Energy compatível.
+
+NOVIDADES DA VERSÃO 2.0 (v03)
+- Interface nova (Windows 11, tema claro/escuro automático), com os comandos
+  desenhados: carrega num botão físico e o botão desenhado acende.
+- Suporte dos Zwift Play (firmware 1.x e 2.x) para o MyWhoosh.
+- Perfis «Zwift» e «MyWhoosh», escolhidos automaticamente pela janela do jogo.
+- Por botão: Toque, Manter premido, Duplo toque e Pressão longa, com Ctrl/Shift/Alt.
+- Mais teclas: Page Up/Down, Home, End, teclado numérico, - + , .
+- As definições da 1.1 são migradas automaticamente. Antes de migrar é feita
+  uma cópia em %LOCALAPPDATA%\ClickKey\settings.v1.json.bak.
+
+INSTALAR (POR CIMA DA VERSÃO ANTERIOR)
+1. Fecha o ClickKey (ícone junto ao relógio → Sair).
+2. Executa ClickKey_Instalar_v03.exe. Instala na mesma pasta e mantém as teclas
+   do Click V1, o último comando e as restantes preferências.
+3. O instalador inclui o runtime .NET. Não é preciso instalar mais nada.
+
+AS PÁGINAS
+- Andar: estado («Pronto: os teus botões chegam ao MyWhoosh», «Zwift: Click V1
+  ligado», «À espera do jogo»), perfil ativo (Automático, Zwift, MyWhoosh…),
+  os três comandos desenhados com a tecla de cada botão, bateria e sinal, e o
+  botão grande «Pausar teclas». Clica num botão desenhado para o editar.
+- Comandos: procurar (8 s, encontra os três tipos de uma vez), ligar, desligar,
+  esquecer; firmware, bateria e sinal; «Ligar os Play quando o MyWhoosh abrir».
+- Perfis: destinos (processos), automático, duplicar, renomear, repor
+  predefinições, exportar e importar em JSON.
+- Definições: arrancar com o Windows, minimizar para junto do relógio, tema,
+  limiar das patilhas, «Enviar teclas apenas com o jogo em primeiro plano».
+- Diagnóstico: registo ao vivo (ligações, pacotes em hexadecimal, botões,
+  teclas enviadas) e botão «Abrir pasta».
+
+EDITAR UM BOTÃO
+1. Na página Andar, clica no botão desenhado (por exemplo «Play direito · A»).
+2. Em «Tecla», clica (ou Enter) e carrega na tecla que queres, com Ctrl/Shift/Alt
+   se precisares. Esc cancela; Backspace limpa.
+   Alternativa: escolhe uma das «Ações MyWhoosh» ou uma tecla da lista completa.
+3. Tipo: «Toque» (tecla em baixo 65 ms) ou «Manter premido» (a tecla fica em
+   baixo enquanto o botão estiver premido). Com «Toque» podes acrescentar
+   «Duplo toque» (2 pressões em menos de 300 ms) e «Pressão longa» (mais de
+   550 ms). O duplo toque atrasa o toque simples desse botão em 300 ms.
+4. «Testar» escreve a tecla numa caixa de teste interna.
+5. Fica guardado de imediato e funciona logo.
+
+USAR COM O ZWIFT (COMO ANTES)
+1. Mantém o ClickKey aberto (pode ficar junto ao relógio).
+2. Abre o Zwift e coloca a janela do jogo em primeiro plano.
+3. O Click V1 envia as duas teclas escolhidas, como na versão 1.1.
+4. Enquanto o Zwift estiver aberto, o ClickKey NUNCA se liga aos Zwift Play:
+   os Play ficam ligados diretamente ao Zwift, como habitualmente. Se o ClickKey
+   os tiver ligados quando o Zwift abre, desliga-os primeiro.
+5. Não emparelhes o mesmo Click V1 dentro do Zwift ou do Companion.
+
+USAR COM O MYWHOOSH
+1. O MyWhoosh tem de estar no mesmo PC com Windows. O controlo é feito por
+   teclado (o «MyWhoosh Link» não é usado nesta versão).
+2. Fecha o Zwift (e o Companion, se estiver ligado aos Play).
+3. Abre o MyWhoosh. Em poucos segundos o ClickKey liga-se sozinho aos dois Play
+   (opção «Ligar os Play quando o MyWhoosh abrir», ativa por omissão).
+   Na primeira vez, acorda os Play (carrega num botão de cada); se não forem
+   encontrados, usa a página Comandos → Procurar.
+4. O perfil «MyWhoosh» é escolhido quando a janela do MyWhoosh fica em primeiro
+   plano. Mapa por omissão (as teclas ainda estão por confirmar no teu MyWhoosh):
+     ← esquerdo ............ virar à esquerda (A, manter premido)
+     → esquerdo ............ virar à direita (D, manter premido)
+     ↑ / ↓ esquerdo ........ setas ↑ / ↓
+     botão lateral esquerdo  mudança abaixo, mais leve (I)
+     botão lateral direito . mudança acima, mais dura (K)
+     patilha esquerda ...... mudança abaixo (I), nos dois sentidos
+     patilha direita ....... mudança acima (K), nos dois sentidos
+     A / B ................. Enter / Esc
+     Y ..................... seta ↑
+     Z ..................... emote 1
+     ligar (esquerdo/direito) esconder/mostrar interface (H)
+5. Quando fechas o MyWhoosh, os Play são libertados (para o Zwift) e todas as
+   teclas são soltas.
+6. «Ligar Play agora» / «Libertar Play» (página Comandos ou menu do relógio)
+   permitem ligar ou libertar à mão, exceto com o Zwift aberto.
+
+SEGURANÇA DO TECLADO
+- Todas as teclas em baixo são soltas quando um comando se desliga, o perfil
+  muda, a janela ativa deixa de ser o jogo, carregas em «Pausar teclas» ou a
+  aplicação fecha (incluindo por erro).
+- «Manter premido» tem um limite de 30 s; depois disso a tecla é solta e fica
+  registado no diagnóstico.
+- Nada é enviado se tiveres uma tecla física ou Shift/Ctrl/Alt/Windows premido,
+  ou se a janela ativa mudar durante o envio.
+- Dois botões com a mesma tecla em «manter premido»: a tecla só sobe quando os
+  dois forem soltos.
+
+SE NÃO FUNCIONAR
+- Não adiciones os comandos como teclado nas Definições do Windows: a ligação
+  é feita dentro do ClickKey.
+- Os Play não se ligam: confirma que o Zwift está fechado e que nenhuma outra
+  aplicação (Companion, BikeControl…) está ligada a eles; acorda-os.
+- Se aparecer «O firmware pode ser mais recente do que o suportado», atualiza
+  ou verifica a versão dos Play no Zwift Companion (suportado até 2.0.1).
+- Os botões acendem na página Andar mas o jogo não reage: confirma que a janela
+  do jogo está em primeiro plano, que não está em pausa e que a tecla faz o
+  esperado num teclado físico. Os dois programas devem correr com o mesmo nível
+  de permissões (normalmente sem administrador).
+- A direção das patilhas: a página Andar mostra ao vivo a posição detetada e a
+  página Diagnóstico regista os valores recebidos. O limiar ajusta-se em
+  Definições.
+- Pasta das definições e do diagnóstico: %LOCALAPPDATA%\ClickKey
+  O registo contém ligações, pacotes, botões e teclas enviadas pelo ClickKey;
+  nunca o que escreves no teclado.
+
+DESINSTALAR
+Definições do Windows > Aplicações > Aplicações instaladas > ClickKey.
+As preferências e o diagnóstico em %LOCALAPPDATA%\ClickKey são preservados.
+
+LICENÇA E CÓDIGO
+Aplicação GPL-3.0-only, sem garantia, independente da Zwift, do MyWhoosh e do
+BikeControl. O código e os scripts de compilação estão em
+ClickKey_Codigo_v03.zip, incluído na instalação e no pacote portátil.
+Consulta LICENSE.txt, ATRIBUICOES.txt e a pasta licencas-terceiros.
+O executável não tem assinatura digital de editor.

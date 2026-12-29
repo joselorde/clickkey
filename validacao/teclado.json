@@ -1,0 +1,11 @@
+{
+  "suite": "Win32 real input",
+  "passed": true,
+  "typed": "acbd",
+  "extendedArrow": true,
+  "zwiftFilter": true,
+  "holdKey": true,
+  "releaseAll": true,
+  "hardwareTested": false,
+  "zwiftTested": false
+}

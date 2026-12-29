@@ -1,0 +1,22 @@
+# Compilacao .NET e pacotes de entrega (binarios vao em GitHub Releases)
+**/bin/
+**/obj/
+publish/
+entrega/
+*.exe
+*.zip
+*.dll
+*.pdb
+*.log
+
+# Ficheiros internos de coordenacao / prompts (contem caminhos locais)
+AGENTS.md
+PROMPT_CODEX.txt
+
+# Sistema operativo / editor
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
